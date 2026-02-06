@@ -54,3 +54,5 @@ async function getWeather() {
     resultDiv.innerHTML = `<p style="color:red;">${error.message}</p>`;
   }
 }
+
+// comment 
